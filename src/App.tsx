@@ -17,7 +17,7 @@ const SeoPage = lazy(() => import('./views/admin/SeoPage'));
 export default function App() {
   return (
     <MotionConfig reducedMotion="user">
-      <BrowserRouter future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
+      <BrowserRouter basename={import.meta.env.BASE_URL.replace(/\/$/, '') || '/'} future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
         <Suspense fallback={<div className="min-h-screen bg-forest" />}>
           <Routes>
             <Route element={<PublicLayout />}>

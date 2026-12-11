@@ -1,0 +1,20 @@
+services:
+  web:
+    build:
+      context: .
+      target: prod
+    ports:
+      - "8080:80"
+    restart: unless-stopped
+
+  # Entorno de desarrollo opcional: docker compose --profile dev up --build dev
+  dev:
+    profiles: ["dev"]
+    build:
+      context: .
+      target: dev
+    ports:
+      - "5173:5173"
+    volumes:
+      - ./:/app:z
+      - /app/node_modules

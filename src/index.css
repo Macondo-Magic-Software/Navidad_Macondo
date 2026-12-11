@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-obsidian font-sans text-ivory antialiased; }
+  ::selection { background: rgba(212, 175, 55, 0.35); }
+  :focus-visible { outline: 2px solid #d4af37; outline-offset: 2px; }
+  input, select, textarea { color-scheme: dark; }
+}
+
+@layer components {
+  .container-lux { @apply mx-auto w-full max-w-7xl px-5 sm:px-8; }
+  .eyebrow { @apply text-[11px] font-semibold uppercase tracking-[0.35em] text-champagne; }
+  .heading { @apply font-display text-4xl font-medium leading-[1.05] text-ivory sm:text-5xl lg:text-6xl; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-xs font-semibold uppercase tracking-[0.18em] transition disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-gold { @apply btn bg-gradient-to-r from-champagne-dark via-champagne to-champagne-light text-obsidian shadow-glow hover:brightness-110; }
+  .btn-ghost { @apply btn border border-champagne/40 text-ivory hover:border-champagne hover:bg-champagne/10; }
+  .btn-sm { @apply px-4 py-2 text-[11px]; }
+  .btn-danger { @apply btn btn-sm border border-crimson-light/40 text-crimson-light hover:bg-crimson/20; }
+  .icon-btn { @apply inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-champagne/25 text-ivory/80 transition hover:border-champagne hover:text-champagne disabled:cursor-not-allowed disabled:opacity-30; }
+  .input { @apply w-full rounded-lg border border-ivory/15 bg-obsidian/60 px-4 py-2.5 text-sm text-ivory placeholder:text-ivory/30 transition focus:border-champagne focus:outline-none; }
+  .label { @apply mb-1.5 block text-[11px] font-semibold uppercase tracking-[0.18em] text-ivory/60; }
+  .panel { @apply rounded-2xl border border-champagne/15 bg-forest-800/60 p-5 sm:p-6; }
+}
+
+.scrollbar-none { scrollbar-width: none; }
+.scrollbar-none::-webkit-scrollbar { display: none; }

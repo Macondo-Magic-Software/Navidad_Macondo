@@ -51,7 +51,7 @@ export function AdminLayout() {
           ))}
         </nav>
         <div className="flex gap-2 border-t border-champagne/10 p-3 lg:flex-col">
-          <a href="/" target="_blank" rel="noreferrer" className="btn-ghost btn-sm"><ExternalLink className="h-3.5 w-3.5" /> Ver sitio</a>
+          <a href={import.meta.env.BASE_URL} target="_blank" rel="noreferrer" className="btn-ghost btn-sm"><ExternalLink className="h-3.5 w-3.5" /> Ver sitio</a>
           <button type="button" className="btn-danger" onClick={logout}><LogOut className="h-3.5 w-3.5" /> Cerrar sesión</button>
         </div>
       </aside>
